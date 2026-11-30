@@ -1,0 +1,6 @@
+{
+  "name": "کامیون من",
+  "description": "اپلیکیشن مدیریت سرویس، نگهداری، مدارک و هزینه‌های کامیون با یادآور خودکار و دستیار صوتی هوشمند",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
